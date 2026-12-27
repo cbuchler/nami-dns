@@ -1,0 +1,7 @@
+name: DNS
+about: Choose DNS over HTTPS or set Wi-Fi and Ethernet DNS servers
+bar:
+  run: echo DNS
+  every: 300
+  icon: network
+  click: /run/current-system/sw/bin/python3 -I "/home/charles/.local/share/nami/plugins/dns/dns.py"

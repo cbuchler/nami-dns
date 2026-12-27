@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=DNS Servers
+Comment=Choose DNS over HTTPS or edit Wi-Fi and Ethernet DNS settings
+Exec=/run/current-system/sw/bin/python3 -I "/home/charles/.local/share/nami/plugins/dns/dns.py"
+Icon=network-wired
+Terminal=false
+Categories=Settings;X-GNOME-NetworkSettings;
+Keywords=DNS;DoH;Network;HTTPS;Resolver;

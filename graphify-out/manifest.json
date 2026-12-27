@@ -1,0 +1,86 @@
+{
+  "dns.py": {
+    "mtime": 1797880206.3747082,
+    "seen": 1797880210.8635495,
+    "ast_hash": "f35a6c75e26c57ac17b4e2c0038a5650",
+    "semantic_hash": ""
+  },
+  "plugin.nami.yaml": {
+    "mtime": 1797863354.6578133,
+    "seen": 1797863581.1754718,
+    "ast_hash": "247db9730f1ff452fae10ae8c91e5e44",
+    "semantic_hash": ""
+  },
+  "test_dns.py": {
+    "mtime": 1797862839.175835,
+    "seen": 1797862862.0559006,
+    "ast_hash": "e94d6b0c4c38a5da171e0bb2d5b3a6b9",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1797879984.1987786,
+    "seen": 1797880010.0723312,
+    "ast_hash": "ceb9a2eb5710d5c75d6b6fe0f10bb8ba",
+    "semantic_hash": ""
+  },
+  "test_doh.py": {
+    "mtime": 1797880194.5384564,
+    "seen": 1797880210.8635755,
+    "ast_hash": "357e46ff5f3536b3e16cbec10a03873a",
+    "semantic_hash": ""
+  },
+  "appearance.py": {
+    "mtime": 1797879876.6807837,
+    "seen": 1797880010.0722733,
+    "ast_hash": "7b4602ca26c422a908579507f1d165d2",
+    "semantic_hash": ""
+  },
+  "editor.py": {
+    "mtime": 1797879984.1982622,
+    "seen": 1797880010.0722988,
+    "ast_hash": "13998c38ceac802cd9b151a801c6f091",
+    "semantic_hash": ""
+  },
+  "qt_runtime.py": {
+    "mtime": 1797879984.1985176,
+    "seen": 1797880010.0723119,
+    "ast_hash": "8da8e29bcf0b325b3fd945530e480956",
+    "semantic_hash": ""
+  },
+  "test_ui.py": {
+    "mtime": 1797879919.639588,
+    "seen": 1797880010.0723271,
+    "ast_hash": "be8623909f8868444c4ba468ac350bb0",
+    "semantic_hash": ""
+  },
+  "previews/01.png": {
+    "mtime": 1797880008.6294932,
+    "seen": 1797880010.0723345,
+    "ast_hash": "a4b2f12bf76cd36b4cfa7c02f5f23af2",
+    "semantic_hash": ""
+  },
+  "previews/02.png": {
+    "mtime": 1797880008.6324196,
+    "seen": 1797880010.072338,
+    "ast_hash": "6842d7ef8ab259a3d70609a575280086",
+    "semantic_hash": ""
+  },
+  "previews/03.png": {
+    "mtime": 1797880008.6348615,
+    "seen": 1797880010.072342,
+    "ast_hash": "23e72f6c51d7581a406851a4e497f4f1",
+    "semantic_hash": ""
+  },
+  "previews/04.png": {
+    "mtime": 1797880008.637309,
+    "seen": 1797880010.0723453,
+    "ast_hash": "fa55e51b362ea48a8ef4ff40f3f9e938",
+    "semantic_hash": ""
+  },
+  "previews/08.png": {
+    "mtime": 1797880008.6398864,
+    "seen": 1797880010.0723486,
+    "ast_hash": "82a9ed5759a6c8d89425fdb91f5f98d4",
+    "semantic_hash": ""
+  }
+}
